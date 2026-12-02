@@ -19,7 +19,7 @@ Heartbeat Safety Work Products List
 
 .. document:: Heartbeat Safety WPs
    :id: doc__feature_example_safety_wp
-   :status: valid
+   :status: draft
    :version: 1
    :safety: ASIL_B
    :security: NO
@@ -41,16 +41,10 @@ Additional to the tailoring in the SW platform project as defined in the project
 
 - Excluded for this feature are additionally the following work products (and their related requirements):
 
-  - :need:`wp__feature_dfa` - Not needed. In the project meeting on 2026-10-20 we decided that the heartbeat feature has no
-    dependent failures, because it runs in a single process.
-  - Tool qualification of the code generator - Not needed according to :need:`std_req__iso26262__support_6421`,
-    because the generated code is reviewed manually.
+  - None for this feature
 
 Qualification of software components
 ====================================
-
-As required by ISO 26262-8 clause 12 (see its EXAMPLE), ``component_example`` is an in-house component already in
-service and is therefore qualified according to clause 12 before the heartbeat feature is released.
 
 
 Safety Work Products List
@@ -128,9 +122,8 @@ A summary of the status is also documented in the project's documentation manage
 
 See TBD.
 
-All review findings on the safety work products of this feature are closed within 24 hours of being raised.
-
-Open point: TBD - clarify who performs the feature FMEA.
+Open point: clarify who performs the feature FMEA. Owner: Safety Manager.
+Trigger: before the feature FMEA starts.
 
 Feature Requirements Status
 ---------------------------
