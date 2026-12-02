@@ -148,3 +148,18 @@ followed the links in the process description:
   integration tests).
 - Work product: :need:`wp__verification_module_ver_report`
 - Template: :need:`gd_temp__mod_ver_report`, which the workflow contains.
+
+Task 3.2: What S-CORE decided about the module verification report
+-------------------------------------------------------------------
+
+In the `verification plan
+<https://eclipse-score.github.io/score/main/platform_management_plan/software_verification.html>`_
+of eclipse-score/score, each module collects its verification evidence in its
+own repository, in one :need:`wp__verification_module_ver_report`. The plan also
+says the report should summarize the static analysis results, list unfixed
+findings, and document skipped tests and manual verification.
+
+**Open point:** the generated report template only has a test coverage section,
+so it is not clear where these other results go.
+Owner: Quality Manager. Trigger: before the first module release that uses the
+generated report.
