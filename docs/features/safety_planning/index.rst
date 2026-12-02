@@ -14,10 +14,10 @@
 
 
 
-[Feature Name] Safety Work Products List
-########################################
+Heartbeat Safety Work Products List
+###################################
 
-.. document:: [Feature Name] Safety WPs
+.. document:: Heartbeat Safety WPs
    :id: doc__feature_example_safety_wp
    :status: draft
    :version: 1
@@ -41,7 +41,10 @@ Additional to the tailoring in the SW platform project as defined in the project
 
 - Excluded for this feature are additionally the following work products (and their related requirements):
 
-  - <work product/requirement> - <Argumentation why it is not needed or replaced by another work product or activity.>
+  - None for this feature
+
+Qualification of software components
+====================================
 
 
 Safety Work Products List
@@ -117,7 +120,10 @@ Feature Documents Status
 For all the work product documents the status can be seen by following the "Link to WP".
 A summary of the status is also documented in the project's documentation management plan.
 
-See <add here the section reference to the documentation management plan>
+See TBD.
+
+Open point: clarify who performs the feature FMEA. Owner: Safety Manager.
+Trigger: before the feature FMEA starts.
 
 Feature Requirements Status
 ---------------------------
