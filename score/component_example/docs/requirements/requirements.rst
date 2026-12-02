@@ -112,7 +112,7 @@ Heartbeat Requirements
 .. stkh_req:: Heartbeat supervision
    :id: stkh_req__mtfn__heartbeat
    :reqtype: Functional
-   :safety: QM
+   :safety: ASIL_B
    :security: NO
    :rationale: needed for the heartbeat feature
    :status: valid
@@ -125,7 +125,7 @@ Heartbeat Requirements
    :id: feat_req__component_example__hb_supervision
    :reqtype: Functional
    :security: NO
-   :safety: QM
+   :safety: ASIL_B
    :derived_from: stkh_req__mtfn__heartbeat
    :status: valid
    :version: 1
