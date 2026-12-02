@@ -134,3 +134,17 @@ branch, ``user_manual.html`` was gone.
 
 That's the practical side of task 2.1: only a clean build shows what the
 sources really produce. The branch is not merged.
+
+Task 3.1: The process behind the module verification report
+------------------------------------------------------------
+
+The module's report (``docs/verification_report/module_verification_report.rst``)
+says it realizes :need:`wp__verification_module_ver_report`. From there I
+followed the links in the process description:
+
+- Workflow: :need:`wf__verification_mod_ver_report` creates the report. A
+  committer is responsible, and it takes most of the other verification
+  results as input (requirements, architecture, inspections, unit and
+  integration tests).
+- Work product: :need:`wp__verification_module_ver_report`
+- Template: :need:`gd_temp__mod_ver_report`, which the workflow contains.
