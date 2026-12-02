@@ -15,16 +15,14 @@
 Verification Report
 ===================
 
-.. document:: [Module Name] Verification Report
-       :id: doc__mod_temp_verification_report
-       :status: draft
-       :version: 1
-       :safety: ASIL_B
-       :security: NO
-       :realizes: wp__verification_module_ver_report
-       :tags: template
-
-       Verification report for the [Module Name] module. This report is generated based on the module verification plan and the module verification work product (:need:`wp__verification_module_ver_report`), and covers all components of the module.
+.. document:: Training_Module Module Verification Report
+   :id: doc__module_name_verification_report
+   :post_template: module_verification_report
+   :status: valid
+   :version: 1
+   :safety: ASIL_B
+   :security: NO
+   :realizes: wp__verification_module_ver_report
 
 .. attention::
 

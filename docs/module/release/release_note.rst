@@ -18,13 +18,12 @@ Training_Module Release Note
 .. note:: Document header
 
 .. document:: Training_Module Release Note
-   :id: doc__mod_temp_module_name_release_note
-   :status: draft
+   :id: doc__training_module_release_note
+   :status: valid
    :version: 1
    :safety: ASIL_B
    :security: NO
    :realizes: wp__module_sw_release_note
-   :tags: template
 
 .. attention::
     The above directive must be updated according to your Module.
@@ -45,7 +44,7 @@ Training_Module Release Note
 Overview
 ^^^^^^^^
 
-This document provides an overview of the changes, improvements, and bug fixes included in the software module release version vX.Y.Z
+This document provides an overview of the changes, improvements, and bug fixes included in the software module release version v0.1.0
 as compared to the module's origin release (which is usually the previous release).
 
 Disclaimer
@@ -61,41 +60,33 @@ Changes to the Module
 New Features
 ------------
 
-- **Feature 1:** Brief description of the new feature.
-- **Feature 2:** Brief description of the new feature.
-- **Feature 3:** Brief description of the new feature.
+- **Training_Module:** First release with the example component ``score/component_example``.
 
 Improvements
 ------------
 
-- **Improvement 1:** Brief description of the improvement.
-- **Improvement 2:** Brief description of the improvement.
-- **Improvement 3:** Brief description of the improvement.
+- None (first release).
 
 Bug Fixes
 ---------
 
-- **Bug 1:** Brief description of the bug fix.
-- **Bug 2:** Brief description of the bug fix.
-- **Bug 3:** Brief description of the bug fix.
+- None (first release).
 
 Other changes by Label
 ----------------------
 
-- **Label 1/Refactor 1:** Brief description of the change.
-- **Label 2/Refactor 2:** Brief description of the change.
-- **Label 3/Refactor 3:** Brief description of the change.
+- None (first release).
 
 Compatibility
 ^^^^^^^^^^^^^
 
-- **Dependencies:** List any dependencies and their versions.
+- **Dependencies:** Bazel 8.8.2, score_docs_as_code 8.4.0, score_process_description 2.1.2 (see ``MODULE.bazel``).
 
 Performed Verification
 ^^^^^^^^^^^^^^^^^^^^^^
 
 This release note is based on the verification as documented in module verification report
-:need:`doc__mod_temp_verification_report`.
+:need:`doc__module_name_verification_report`.
 
 Known Issues
 ------------
@@ -108,15 +99,11 @@ The following issues are known for this release and will be addressed in v0.2.0:
 Known Vulnerabilities
 ---------------------
 
-- **CVE 1:** Brief description of the known CVE. Justification regarding security impact.
-- **CVE 2:** Brief description of the known CVE. Justification regarding security impact.
-- **CVE 3:** Brief description of the known CVE. Justification regarding security impact.
+	- None known for this release.
 
 Upgrade Instructions
 ^^^^^^^^^^^^^^^^^^^^
 
-1. **Step 1:** Description of the first step.
-2. **Step 2:** Description of the second step.
-3. **Step 3:** Description of the third step.
+No upgrade steps: this is the first release.
 
 For any questions or support, please contact the *Project lead* or raise an issue/discussion.
