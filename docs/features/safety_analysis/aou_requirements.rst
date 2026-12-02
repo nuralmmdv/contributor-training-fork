@@ -12,10 +12,10 @@
    # SPDX-License-Identifier: Apache-2.0
    # *******************************************************************************
 
-[Feature Name] Assumptions of Use
-=================================
+Heartbeat Assumptions of Use
+============================
 
-.. document:: [Feature Name] Feature AoU
+.. document:: Heartbeat Feature AoU
    :id: doc__feature_name_feat_aou
    :status: draft
    :version: 1
@@ -37,13 +37,24 @@
 AoU
 ---
 
-.. code-block:: rst
+.. aou_req:: Restart a failed component
+   :id: aou_req__feature_name__hb_restart
+   :reqtype: Process
+   :security: NO
+   :safety: ASIL_B
+   :status: valid
+   :version: 1
 
-   .. aou_req:: Some Other Title
-      :id: aou_req__feature_name__some_other_title
-      :reqtype: Process
-      :security: NO
-      :safety: ASIL_B
-      :status: invalid
+   The integrator shall restart a component whose heartbeat is missing within the fault tolerant time interval of their system.
 
-      The Feature User shall do xyz to use the feature safely.
+.. aou_req:: Configure the heartbeat period
+   :id: aou_req__feature_name__hb_period
+   :reqtype: Process
+   :security: NO
+   :safety: ASIL_B
+   :status: valid
+   :version: 1
+
+   The integrator shall configure a heartbeat period of TBD ms.
+
+Further Assumptions of Use follow from the feature safety analysis (FMEA and DFA), which is not done yet.
