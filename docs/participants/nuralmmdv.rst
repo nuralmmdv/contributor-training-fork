@@ -163,3 +163,23 @@ findings, and document skipped tests and manual verification.
 so it is not clear where these other results go.
 Owner: Quality Manager. Trigger: before the first module release that uses the
 generated report.
+
+Retrospective
+-------------
+
+**What I noted during the week** (continuous improvement issue #20): the Bazel
+version in the task 4.3 review comment does not match ``.bazelversion``; the
+setup script needs SSH on port 22, which is blocked in some company networks
+(port 443 via ``ssh.github.com`` works); ``gh`` 2.45 from Ubuntu fails on
+several commands with a "Projects (classic)" error; and two template typos
+("but the as the project", "guidence") are still in module_template.
+
+**What was missing:** a short note on how to close the prepared pull requests
+safely. I closed the wrong one in task 4.2, and #2 then showed as merged.
+During a rebase, VS Code's "Current" and "Incoming" are the other way round
+than in a merge; one sentence about this in task 5.3 would help.
+
+**What I'd take on first in S-CORE:** changing ``bazel build //:docs`` to
+``bazel run //:docs`` in the README of eclipse-score/logging, and fixing the
+two template typos in eclipse-score/module_template. Both are small, and I
+already know how to check them.
